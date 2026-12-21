@@ -1,0 +1,16 @@
+kernel,N,rank,s2/s1,eps_k1,eps_k3,k_energi99,k_energi99_9
+gaussian,17,1,1.0968e-16,0.0000,0.0000,1,1
+gaussian_terpotong_melingkar,17,6,8.5867e-03,0.0138,0.0077,1,1
+gaussian_anisotropik_sejajar_sumbu,17,1,1.2967e-16,0.0000,0.0000,1,1
+gaussian_anisotropik_45derajat,17,17,5.0000e-01,0.5000,0.1250,4,5
+cakram,17,6,2.2836e-01,0.3088,0.1626,5,6
+gaussian,33,1,9.3235e-17,0.0000,0.0000,1,1
+gaussian_terpotong_melingkar,33,11,6.1754e-03,0.0104,0.0068,1,1
+gaussian_anisotropik_sejajar_sumbu,33,1,7.0211e-17,0.0000,0.0000,1,1
+gaussian_anisotropik_45derajat,33,33,5.0000e-01,0.5000,0.1250,4,5
+cakram,33,11,2.3955e-01,0.3124,0.1684,7,11
+gaussian,65,1,1.0319e-16,0.0000,0.0000,1,1
+gaussian_terpotong_melingkar,65,20,5.2886e-03,0.0091,0.0062,1,1
+gaussian_anisotropik_sejajar_sumbu,65,1,7.9688e-17,0.0000,0.0000,1,1
+gaussian_anisotropik_45derajat,65,34,5.0000e-01,0.5000,0.1250,4,5
+cakram,65,20,2.3986e-01,0.3141,0.1727,8,18

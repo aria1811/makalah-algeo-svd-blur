@@ -1,0 +1,5 @@
+option.BLUR_MODE=Blur mode
+value.BLUR_MODE.0=Off (copy)
+value.BLUR_MODE.1=Full 2D
+value.BLUR_MODE.2=Separable (2 passes)
+option.BLUR_N=Kernel size N
